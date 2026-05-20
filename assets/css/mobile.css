@@ -1,0 +1,475 @@
+.highlighted {
+    padding-top: 32px;
+    padding-bottom: 40px;
+}
+
+.highlighted__inner {
+    gap: 24px;
+}
+
+.highlighted__banner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    width: 100%;
+    padding: 20px;
+    gap: 16px;
+    border-radius: 24px;
+    background: rgba(31, 31, 31, 0.06);
+    box-sizing: border-box;
+}
+
+.highlighted__banner-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 12px;
+}
+
+.highlighted__banner-badge {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 16px;
+    gap: 8px;
+    height: 28px;
+    background: #ffffff;
+    border-radius: 100px;
+    box-shadow: var(--shadow-ui);
+    font-family: 'Inter', sans-serif;
+    font-weight: 460;
+    font-size: 14px;
+    line-height: 135%;
+    color: #1f1f1f;
+    font-variation-settings: 'slnt' 0;
+}
+
+.highlighted__banner-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #658754;
+    flex-shrink: 0;
+}
+
+.highlighted__banner-btn {
+    display: flex;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.highlighted__banner-btn img {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+.highlighted__banner-text {
+    width: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 380;
+    font-size: 16px;
+    line-height: 135%;
+    color: #1f1f1f;
+    font-variation-settings: 'slnt' 0;
+}
+
+.highlighted__label {
+    font-size: 16px;
+}
+
+.highlighted__dot {
+    width: 6px;
+    height: 6px;
+}
+
+.highlighted__title {
+    font-size: 32px;
+}
+
+.highlighted__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.highlighted__intro {
+    gap: 8px;
+}
+
+.btn--visit-shop {
+    align-self: flex-start;
+    padding: 14px 40px;
+    min-width: 0;
+    height: auto;
+    font-family: 'Inter', sans-serif;
+    font-weight: 460;
+    font-size: 15px;
+    line-height: 120%;
+}
+
+.highlighted__fade--left,
+.highlighted__fade--right {
+    display: none;
+}
+
+.highlighted__slider,
+.highlighted__viewport {
+    height: 394px;
+}
+
+.highlighted__viewport {
+    touch-action: pan-y;
+}
+
+.product-card[data-offset='-2'],
+.product-card[data-offset='2'] {
+    width: 140px;
+    opacity: 0.5;
+}
+
+.product-card[data-offset='-1'],
+.product-card[data-offset='1'] {
+    width: 200px;
+    opacity: 0.7;
+}
+
+.product-card[data-offset='0'] {
+    width: 272px;
+    padding: 6px;
+    gap: 8px;
+    border-radius: 24px;
+    opacity: 1;
+}
+
+.product-card[data-offset='0'] .product-card__media {
+    padding: 8px 0;
+    border-radius: 18px;
+}
+
+.product-card[data-offset='0'] .product-card__media-top {
+    min-height: 32px;
+    padding: 0 8px;
+    align-items: center;
+}
+
+.product-card[data-offset='0'] .product-card__badge--sale {
+    padding: 6px 8px;
+    font-size: 14px;
+    line-height: 135%;
+}
+
+.product-card[data-offset='0'] .product-card__badge--popular {
+    padding: 4px 6px;
+    font-size: 12px;
+}
+
+.product-card[data-offset='0'] .product-card__wish {
+    width: 32px;
+    height: 32px;
+    border-radius: 96px;
+}
+
+.product-card[data-offset='0'] .product-card__wish img,
+.product-card[data-offset='0'] .product-card__heart {
+    width: 19.2px;
+    height: 19.2px;
+}
+
+.product-card[data-offset='0'] .product-card__img {
+    width: 220px;
+    height: 220px;
+}
+
+.product-card[data-offset='0'] .product-card__body {
+    gap: 12px;
+}
+
+.product-card[data-offset='0'] .product-card__info {
+    gap: 5px;
+}
+
+.product-card[data-offset='0'] .product-card__name {
+    font-size: 20px;
+    line-height: 120%;
+}
+
+.product-card[data-offset='0'] .product-card__desc {
+    font-size: 14px;
+    line-height: 120%;
+}
+
+.product-card[data-offset='0'] .product-card__price {
+    font-size: 18px;
+}
+
+.product-card[data-offset='0'] .product-card__price-old {
+    font-size: 14px;
+}
+
+.product-card[data-offset='0'] .product-card__add {
+    padding: 11px 32px;
+    font-size: 15px;
+    line-height: 120%;
+    min-height: 33px;
+    border-radius: 120px;
+}
+
+.hero-wrap {
+    max-width: 100%;
+}
+
+.hero {
+    height: auto;
+    min-height: 765.85px;
+    max-width: 100%;
+    padding: 16px 16px 48px;
+}
+
+.hero__bg,
+.hero__shade {
+    width: 100%;
+    height: 100%;
+}
+
+.hero__shade-layer--header-menu,
+.hero__shade-layer--header-buttons {
+    display: none;
+}
+
+.hero__shade-layer--side {
+    background: radial-gradient(95.25% 33.86% at 50% 50.03%, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.hero__shade-layer--bottom {
+    background: linear-gradient(186.09deg, rgba(0, 0, 0, 0) 50.18%, rgba(0, 0, 0, 0.6) 72.98%, rgba(0, 0, 0, 0.6) 95.71%);
+}
+
+.hero__inner {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 701px;
+    gap: 300px;
+    align-items: stretch;
+}
+
+.header {
+    width: 100%;
+    height: 44px;
+    gap: 0;
+    justify-content: space-between;
+}
+
+.header__left {
+    width: auto;
+}
+
+.header__logo {
+    width: 183.02px;
+    height: 30px;
+}
+
+.header__logo img {
+    width: 183.02px;
+    height: 30px;
+}
+
+.header__nav,
+.header__cta {
+    display: none;
+}
+
+.header__user {
+    display: none;
+}
+
+.header__icons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    height: 44px;
+    padding: 0;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.header__right {
+    width: auto;
+    height: 44px;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.header__icons .icon-btn {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    max-width: 44px;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    background: transparent;
+}
+
+.header__icons .icon-btn.glass::before {
+    display: none;
+}
+
+.header__icons .icon-btn.glass {
+    background: transparent;
+    box-shadow: none;
+}
+
+.header__icons .icon-btn__rings {
+    display: none;
+}
+
+.header__icons .icon-btn img {
+    width: 24px;
+    height: 24px;
+}
+
+.header__icons .icon-btn--cart img {
+    width: 24px;
+    height: 24px;
+}
+
+.header__icons .icon-btn--menu img {
+    width: 28px;
+    height: 28px;
+}
+
+.icon-btn--menu {
+    display: flex;
+}
+
+.hero__bottom {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    gap: 0;
+    align-items: stretch;
+}
+
+.hero__content {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    flex: 1 1 auto;
+    align-items: flex-start;
+    padding-top: 0;
+    gap: 12px;
+}
+
+.tags {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    padding: 6px 12px;
+    gap: 12px 16px;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    min-height: 32px;
+    border-radius: 16px;
+    --glass-blur: 16px;
+}
+
+.tag {
+    gap: 7px;
+    font-size: 12px;
+}
+
+.tag img {
+    width: 20px;
+    height: 20px;
+}
+
+.hero__main {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.hero__head {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.hero__title {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    font-size: 40px;
+    text-align: left;
+}
+
+.hero__text-wrap {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 0;
+    align-items: flex-start;
+}
+
+.hero__text {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    font-size: 14px;
+    font-weight: 380;
+    text-align: left;
+}
+
+.hero__buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    align-self: flex-start;
+    justify-content: flex-start;
+    position: static;
+}
+
+.hero__buttons .btn--glass {
+    display: none;
+}
+
+.btn--white {
+    padding: 14px 62px 14px 40px;
+    width: 191px;
+    min-width: 191px;
+    max-width: 100%;
+    height: 39px;
+    font-size: 15px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.btn__arrow {
+    width: 35.6px;
+    height: 35.6px;
+}
+
+.hero .promo {
+    display: none;
+}
