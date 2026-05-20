@@ -22,7 +22,6 @@
             card.dataset.offset = String(offset);
             card.classList.toggle('product-card--active', offset === 0);
             card.classList.toggle('product-card--featured', offset === 0);
-            card.setAttribute('aria-hidden', Math.abs(offset) > 2 ? 'true' : 'false');
         });
     }
 
