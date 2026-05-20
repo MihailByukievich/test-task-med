@@ -8,13 +8,8 @@
         display: none;
     }
 
-    .highlighted__viewport {
+    .highlighted-swiper {
         touch-action: pan-y;
-        cursor: grab;
-    }
-
-    .highlighted__viewport:active {
-        cursor: grabbing;
     }
 }
 

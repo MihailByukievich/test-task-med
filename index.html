@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400&family=Inter:opsz,wght@14..32,380..520&display=swap"
           rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/desktop.css">
     <link rel="stylesheet" href="assets/css/tablet.css" media="(max-width: 1079px)">
     <link rel="stylesheet" href="assets/css/mobile.css" media="(max-width: 699px)">
@@ -54,12 +55,12 @@
                         <button type="button" class="icon-btn icon-btn--cart glass">
                              <span class="icon-btn__rings">
                               <svg class="icon-btn__ring-base" width="46" height="46" viewBox="0 0 46 46" fill="none"
->
+                              >
                                 <path d="M23 0C10.2975 0 0 10.2975 0 23C0 35.7025 10.2975 46 23 46C35.7025 46 46 35.7025 46 23C46 10.2975 35.7025 0 23 0ZM23 43.24C11.8218 43.24 2.76 34.1782 2.76 23C2.76 11.8218 11.8218 2.76 23 2.76C34.1782 2.76 43.24 11.8218 43.24 23C43.24 34.1782 34.1782 43.24 23 43.24Z"
                                       fill="#1F1F1F" fill-opacity="0.4"/>
                               </svg>
                               <svg class="icon-btn__ring-arc" width="43" height="48" viewBox="0 0 43 48" fill="none"
->
+                              >
                                 <defs>
                                   <filter id="cartEllipse27Glow" x="0" y="0" width="43" height="47.8367"
                                           filterUnits="userSpaceOnUse"
@@ -181,7 +182,7 @@
         </div>
 
         <div class="highlighted__slider">
-            <div class="highlighted__viewport">
+            <div class="swiper highlighted-swiper">
                 <div class="highlighted__fade highlighted__fade--left"></div>
                 <div class="highlighted__fade highlighted__fade--right"></div>
                 <button type="button" class="highlighted__nav highlighted__nav--prev">
@@ -190,134 +191,139 @@
                 <button type="button" class="highlighted__nav highlighted__nav--next">
                     <img src="assets/icons/Frame 1171277216.svg" alt="" width="40" height="40">
                 </button>
-                <div class="highlighted__track" id="products-track">
-                    <article class="product-card" data-index="0">
-                        <div class="product-card__media">
-                            <div class="product-card__media-top">
-                                <button type="button" class="product-card__wish">
-                                    <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
-                                </button>
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <div class="product-card__media-top">
+                                    <button type="button" class="product-card__wish">
+                                        <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
+                                    </button>
+                                </div>
+                                <img class="product-card__img"
+                                     src="assets/images/1d6dc4916b9373382bf770c9895012c9b1430f18.png"
+                                     alt="Betaine HCL With Pepsin">
                             </div>
-                            <img class="product-card__img"
-                                 src="assets/images/1d6dc4916b9373382bf770c9895012c9b1430f18.png"
-                                 alt="Betaine HCL With Pepsin">
-                        </div>
-                        <div class="product-card__body">
-                            <div class="product-card__info">
-                                <h3 class="product-card__name">Betaine HCL</h3>
-                                <p class="product-card__desc">With Pepsin</p>
+                            <div class="product-card__body">
+                                <div class="product-card__info">
+                                    <h3 class="product-card__name">Betaine HCL</h3>
+                                    <p class="product-card__desc">With Pepsin</p>
+                                </div>
+                                <div class="product-card__footer">
+                                    <span class="product-card__price">$245.99</span>
+                                    <button type="button" class="product-card__add">Add</button>
+                                </div>
                             </div>
-                            <div class="product-card__footer">
-                                <span class="product-card__price">$245.99</span>
-                                <button type="button" class="product-card__add">Add</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="product-card" data-index="1">
-                        <div class="product-card__media">
-                            <div class="product-card__media-top">
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <div class="product-card__media-top">
                 <span class="product-card__badge product-card__badge--popular">
                   <img src="assets/icons/Vector (2).svg" alt="" width="9" height="12" class="product-card__bolt">
                   Popular
                 </span>
-                                <button type="button" class="product-card__wish">
-                                    <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
-                                </button>
-                            </div>
-                            <img class="product-card__img"
-                                 src="assets/images/5b448a602ae76220cfd749b1a79c879a3dff6f7b.png"
-                                 alt="Glutathione Liposomal">
-                        </div>
-                        <div class="product-card__body">
-                            <div class="product-card__info">
-                                <h3 class="product-card__name">Glutathione</h3>
-                                <p class="product-card__desc">Liposomal</p>
-                            </div>
-                            <div class="product-card__footer">
-                                <span class="product-card__price">$24.99</span>
-                                <button type="button" class="product-card__add">Add</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="product-card product-card--featured" data-index="2">
-                        <div class="product-card__media">
-                            <div class="product-card__media-top">
-                                <span class="product-card__badge product-card__badge--sale">50% off</span>
-                                <button type="button" class="product-card__wish">
-                                    <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
-                                </button>
-                            </div>
-                            <img class="product-card__img"
-                                 src="assets/images/637fc222f5e381803147b17f9eb9221f57ee361d.png"
-                                 alt="Saccharomycin boulardi">
-                        </div>
-                        <div class="product-card__body">
-                            <div class="product-card__info">
-                                <h3 class="product-card__name">Saccharomycin boulardi</h3>
-                                <p class="product-card__desc">Monoglyceride fish oil</p>
-                            </div>
-                            <div class="product-card__footer">
-                                <div class="product-card__prices">
-                                    <span class="product-card__price">$25.99</span>
-                                    <span class="product-card__price-old">$44.99</span>
+                                    <button type="button" class="product-card__wish">
+                                        <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
+                                    </button>
                                 </div>
-                                <button type="button" class="product-card__add">Add</button>
+                                <img class="product-card__img"
+                                     src="assets/images/5b448a602ae76220cfd749b1a79c879a3dff6f7b.png"
+                                     alt="Glutathione Liposomal">
                             </div>
-                        </div>
-                    </article>
-
-                    <article class="product-card" data-index="3">
-                        <div class="product-card__media">
-                            <div class="product-card__media-top">
-                                <button type="button" class="product-card__wish product-card__wish--active"
->
-                                    <img src="assets/icons/Vector (1).svg" alt="" class="product-card__heart">
-                                </button>
+                            <div class="product-card__body">
+                                <div class="product-card__info">
+                                    <h3 class="product-card__name">Glutathione</h3>
+                                    <p class="product-card__desc">Liposomal</p>
+                                </div>
+                                <div class="product-card__footer">
+                                    <span class="product-card__price">$24.99</span>
+                                    <button type="button" class="product-card__add">Add</button>
+                                </div>
                             </div>
-                            <img class="product-card__img"
-                                 src="assets/images/89b44ec9c9e415153e00e7d7a25db0bf07238c39.png"
-                                 alt="Micellized Vitamin A">
-                        </div>
-                        <div class="product-card__body">
-                            <div class="product-card__info">
-                                <h3 class="product-card__name">Micellized</h3>
-                                <p class="product-card__desc">Vitamin A</p>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <div class="product-card__media-top">
+                                    <span class="product-card__badge product-card__badge--sale">50% off</span>
+                                    <button type="button" class="product-card__wish">
+                                        <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
+                                    </button>
+                                </div>
+                                <img class="product-card__img"
+                                     src="assets/images/637fc222f5e381803147b17f9eb9221f57ee361d.png"
+                                     alt="Saccharomycin boulardi">
                             </div>
-                            <div class="product-card__footer">
-                                <span class="product-card__price">$245.99</span>
-                                <button type="button" class="product-card__add">Add</button>
+                            <div class="product-card__body">
+                                <div class="product-card__info">
+                                    <h3 class="product-card__name">Saccharomycin boulardi</h3>
+                                    <p class="product-card__desc">Monoglyceride fish oil</p>
+                                </div>
+                                <div class="product-card__footer">
+                                    <div class="product-card__prices">
+                                        <span class="product-card__price">$25.99</span>
+                                        <span class="product-card__price-old">$44.99</span>
+                                    </div>
+                                    <button type="button" class="product-card__add">Add</button>
+                                </div>
                             </div>
-                        </div>
-                    </article>
-
-                    <article class="product-card" data-index="4">
-                        <div class="product-card__media">
-                            <div class="product-card__media-top">
-                                <span class="product-card__badge product-card__badge--sale product-card__badge--sm">50% off</span>
-                                <button type="button" class="product-card__wish">
-                                    <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
-                                </button>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <div class="product-card__media-top">
+                                    <button type="button" class="product-card__wish product-card__wish--active">
+                                        <img src="assets/icons/Vector (1).svg" alt="" class="product-card__heart">
+                                    </button>
+                                </div>
+                                <img class="product-card__img"
+                                     src="assets/images/89b44ec9c9e415153e00e7d7a25db0bf07238c39.png"
+                                     alt="Micellized Vitamin A">
                             </div>
-                            <img class="product-card__img"
-                                 src="assets/images/3ccc23344ac0831aa400e60533e7d0c7d346cb06.png"
-                                 alt="B Complex With Benfotiamine">
-                        </div>
-                        <div class="product-card__body">
-                            <div class="product-card__info">
-                                <h3 class="product-card__name">B Complex</h3>
-                                <p class="product-card__desc">With Benfotiamine</p>
-                            </div>
-                            <div class="product-card__footer">
-                                <div class="product-card__prices">
+                            <div class="product-card__body">
+                                <div class="product-card__info">
+                                    <h3 class="product-card__name">Micellized</h3>
+                                    <p class="product-card__desc">Vitamin A</p>
+                                </div>
+                                <div class="product-card__footer">
                                     <span class="product-card__price">$245.99</span>
-                                    <span class="product-card__price-old">$484.99</span>
+                                    <button type="button" class="product-card__add">Add</button>
                                 </div>
-                                <button type="button" class="product-card__add">Add</button>
                             </div>
-                        </div>
-                    </article>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <div class="product-card__media-top">
+                                    <span class="product-card__badge product-card__badge--sale product-card__badge--sm">50% off</span>
+                                    <button type="button" class="product-card__wish">
+                                        <img src="assets/icons/Union.svg" alt="" class="product-card__heart">
+                                    </button>
+                                </div>
+                                <img class="product-card__img"
+                                     src="assets/images/3ccc23344ac0831aa400e60533e7d0c7d346cb06.png"
+                                     alt="B Complex With Benfotiamine">
+                            </div>
+                            <div class="product-card__body">
+                                <div class="product-card__info">
+                                    <h3 class="product-card__name">B Complex</h3>
+                                    <p class="product-card__desc">With Benfotiamine</p>
+                                </div>
+                                <div class="product-card__footer">
+                                    <div class="product-card__prices">
+                                        <span class="product-card__price">$245.99</span>
+                                        <span class="product-card__price-old">$484.99</span>
+                                    </div>
+                                    <button type="button" class="product-card__add">Add</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </div>
         </div>
@@ -325,6 +331,7 @@
 </section>
 
 
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
